@@ -1,0 +1,13 @@
+2026-05-03 10:00:01 [INFO] Server started successfully on port 8080
+2026-05-03 10:05:22 [INFO] User login successful: admin
+2026-05-03 10:15:45 [WARNING] Disk space low on /dev/sda1
+2026-05-03 10:20:10 [ERROR] Database connection failed: Timeout occurred
+2026-05-03 10:21:05 [ERROR] Database connection failed: Timeout occurred
+2026-05-03 10:25:30 [INFO] Retry mechanism triggered for DB connection
+2026-05-03 10:30:00 [ERROR] Out of memory error in worker thread
+2026-05-03 10:45:12 [INFO] Garbage collection completed
+2026-05-03 10:50:00 [WARNING] Disk space low on /dev/sda1
+2026-05-03 11:00:00 [ERROR] Permission denied when accessing /etc/secrets
+2026-05-03 11:15:20 [INFO] System health check passed
+2026-05-03 11:30:00 [ERROR] Timeout occurred while calling external API
+2026-05-03 11:45:00 [INFO] User logout successful: admin

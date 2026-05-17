@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --color-background: #09090b;
+  --color-surface: #121214;
+  --color-surface-hover: #18181b;
+  --color-border: #27272a;
+  --color-border-hover: #3f3f46;
+  --color-primary: #818cf8;
+  --color-error: #ef4444;
+  --color-warning: #eab308;
+  --color-info: #3b82f6;
+  --color-success: #22c55e;
+  
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-background text-zinc-300 antialiased font-sans;
+}
+
+.glass-panel {
+  @apply bg-surface border border-border rounded-xl shadow-lg relative overflow-hidden;
+}
+
+.glass-panel::before {
+  content: "";
+  @apply absolute inset-0 bg-gradient-to-b from-white/[0.03] to-transparent pointer-events-none;
+}
+
